@@ -1,0 +1,28 @@
+{
+    "programs": [
+      {
+        "id": "1",
+        "title": "B.Tech. Computer Science and Engineering",
+        "details": {
+          "overview": "<ul><li>The B Tech in Computer Science and Engineering program offered by ALARD University Pune is one of the best four-year full-time courses for quality education and overall growth of the students.</li><li>The program emphazise on applying mathematics and principles of computing to solve engineering problems.</li><li>CSE graduates cater to the needs of most industries, including software, healthcare, communications, manufacturing, automobile to name a few.</li><li>This program has been designed taking into consideration the views of various academicians and industry experts.</li></ul>",
+          "eligibility": "<ul><li>Candidates must have passed 10+2 Examination with minimum 45% aggregate marks (for General category) and 40% aggregate marks (for Reserved category) with Mathematics and Physics as compulsory subjects and Chemistry/ Computer Science/ Electronics/ Information Technology/ Biology/ Informatics Practices/ Biotechnology/ Technical Vocational subject/ Agriculture/ Engineering Graphics/ Business Studies/ Entrepreneurship as optional subjects.</li><li>Candidate must have positive score in any of this JEE/ MH-CET/ AUSET.</li></ul>",
+          "specialization": "<ul><li>Cyber Security and Forensics</li></ul>",
+          "fee": "<ul><li>INR 2,25,000 per year</li></ul>",
+          "duration": "<ul><li>4 Years</li></ul>"
+        }
+      },
+      {
+        "id": "2",
+        "title": "B.Tech. Computer Science and Engineering (Cyber Security and Forensics)",
+        "details": {
+          "overview": "<ul><li>The B Tech in Computer Science and Engineering program offered by ALARD University Pune is one of the best four-year full-time courses for quality education and overall growth of the students.</li><li>The program emphazise on applying mathematics and principles of computing to solve engineering problems.</li><li>CSE graduates cater to the needs of most industries, including software, healthcare, communications, manufacturing, automobile to name a few.</li><li>This program has been designed taking into consideration the views of various academicians and industry experts.</li></ul>",
+          "eligibility": "<ul><li>Candidates must have passed 10+2 Examination with minimum 45% aggregate marks (for General category) and 40% aggregate marks (for Reserved category) with Mathematics and Physics as compulsory subjects and Chemistry/ Computer Science/ Electronics/ Information Technology/ Biology/ Informatics Practices/ Biotechnology/ Technical Vocational subject/ Agriculture/ Engineering Graphics/ Business Studies/ Entrepreneurship as optional subjects.</li><li>Candidate must have positive score in any of this JEE/ MH-CET/ AUSET.</li></ul>",
+          "specialization": "NA",
+          "fee": "<ul><li>INR 2,25,000 per year</li></ul>",
+          "duration": "<ul><li>4 Years</li></ul>"
+        }
+      }
+
+    ]
+  }
+  
